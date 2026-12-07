@@ -1,0 +1,52 @@
+{
+  "name": "Hanz Quezada",
+  "contactName": "Hanz Quezada",
+  "role": "One Tap. Instant Connect.",
+  "bio": "",
+  "avatar": "./images/HanzQuezada_Profile.jpg",
+  "phone": "+639937755956",
+  "phone2": "",
+  "email": "quezadahanzleonard25@gmail.com",
+  "branding": {
+    "tagline": "Chilling",
+    "accent": "#D4D4D8",
+    "initials": "HQ",
+    "verified": false
+  },
+  "quickActions": ["instagram", "facebook", "tiktok", "call", "email", "share"],
+  "links": [
+    {
+      "label": "Instagram",
+      "subtitle": "@H_Silvia",
+      "href": "https://www.instagram.com/H_Silvia/",
+      "icon": "instagram"
+    },
+    {
+      "label": "Facebook / Messenger",
+      "subtitle": "Hanz Quezada",
+      "href": "https://www.facebook.com/search/top?q=Hanz%20Quezada",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "subtitle": "@urfav_quezada",
+      "href": "https://www.tiktok.com/@urfav_quezada",
+      "icon": "tiktok"
+    },
+    {
+      "label": "Email",
+      "subtitle": "quezadahanzleonard25@gmail.com",
+      "href": "mailto:quezadahanzleonard25@gmail.com",
+      "copy": "quezadahanzleonard25@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Mobile",
+      "subtitle": "0993 775 5956",
+      "href": "tel:+639937755956",
+      "copy": "09937755956",
+      "icon": "phone"
+    }
+  ],
+  "gallery": [ "./images/HanzQuezada1.jpg", "./images/HanzQuezada2.jpg" ]
+}
